@@ -1,0 +1,52 @@
+h1 {
+    text-align: center;
+    font-family:cursive;
+    font-size: 5rem;
+    font-weight: 900;
+    margin-left: auto;
+    margin-right: auto;
+    color: white;
+}
+#header {
+margin-left: auto;
+margin-right:auto ;
+}
+
+#logo {
+    display: block;
+    width: 400px;
+    height: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+.core-content {
+    text-align: center;
+    color: white;
+}
+.core-content p {
+    font-size: x-large;
+}
+.services {
+ font-weight: 900;   
+}
+html{
+    background-color: black;
+}
+#bottom-buttons {
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color: white;
+}
+.service-area {
+    color: white;
+    text-align: center;
+}
+.monmouth {
+    display: inline-block;
+    text-align: left;
+}
+.ocean {
+display: inline-block;
+text-align: left;
+}
